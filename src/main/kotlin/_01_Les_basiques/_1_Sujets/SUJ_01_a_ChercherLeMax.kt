@@ -1,4 +1,4 @@
-package _01_Les_basiques._1_Sujets
+/*package _01_Les_basiques._1_Sujets
 
 import _10_Demos_et_tests.DataTestChercherLeMax
 import _10_Demos_et_tests.demoEnLot
@@ -16,7 +16,12 @@ import _10_Demos_et_tests.testerEnLot
  * @return Une liste contenant la valeur maxi suivie de son indice.
  */
 fun firstMax(list: List<Int>): List<Int> {
-    var iMax = 0
+    var valeurMax = list[0]
+
+
+    for (iMax in list) {
+
+    }
     // A COMPLETER ICI
     return  listOf(list[iMax], iMax)
 }
@@ -35,9 +40,9 @@ val listDataTests_01a = listOf(dataTest01_01a, dataTest02_01a)
    --------------------------------*/
 
 fun main() {
-    testerEnLot(listDataTests_01a)
-    demoEnLot(listDataTests_01a)
-}
+    //testerEnLot(listDataTests_01a)
+    //demoEnLot(listDataTests_01a)
+}*/
 
 
 

@@ -19,7 +19,10 @@ import _10_Demos_et_tests.testerEnLot
  */
 
 fun findFirstValue(value: Number, list: List<Number>): Int {
-    // A COMPLETER ICI
+        for (v in list.indices) {
+            if (list[v] == value)
+                return v
+        }
     return -1
 }
 
@@ -40,4 +43,5 @@ val listDataTests_01b = listOf(dataTest01_01b , dataTest02_01b)
 fun main() {
     testerEnLot(listDataTests_01b)
     demoEnLot(listDataTests_01b)
+
 }

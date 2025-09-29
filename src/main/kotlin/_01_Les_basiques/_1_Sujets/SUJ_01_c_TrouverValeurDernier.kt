@@ -18,9 +18,13 @@ import _10_Demos_et_tests.testerEnLot
  * @return Indice de la dernière occurrence de la valeur cherchée.
  */
 fun findLastValue(value: Number, list: List<Number>): Int {
-    var iVal = -1
-    // A COMPLETER ICI
-    return iVal
+    for (v in list.indices.reversed()) {
+        if (list[v] == value) {
+            return v
+        }
+
+    }
+    return -1
 }
 
 
